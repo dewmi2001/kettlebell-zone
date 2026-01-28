@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout Programs - Kettlebell Zone</title>
+    <link rel="stylesheet" href="css/programs.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <div class="logo">
+            <img src="images/gym.png" alt="Kettlebell Zone Logo">
+        </div>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="programs.html" class="active">Workout Programs</a>
+            <a href="recipes.html">Recipes</a>
+            <a href="store.html">Store</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Signup</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-programs">
+        <h1>Free Workout Programs</h1>
+        <div class="programs-hero-grid">
+            <div class="program-hero-card">
+                <img src="images/12.avif" alt="Beginner Friendly">
+                <div class="program-hero-overlay">
+                    <h3>Beginner Friendly</h3>
+                    <button class="btn-hero" data-program="beginner">Start Today</button>
+                </div>
+            </div>
+            <div class="program-hero-card">
+                <img src="images/16.avif" alt="Moderate to Advanced">
+                <div class="program-hero-overlay">
+                    <h3>Moderate to Advanced</h3>
+                    <button class="btn-hero" data-program="moderate">Start Today</button>
+                </div>
+            </div>
+            <div class="program-hero-card">
+                <img src="images/4.jpg" alt="Weight Loss">
+                <div class="program-hero-overlay">
+                    <h3>Weight Loss</h3>
+                    <button class="btn-hero" data-program="weight-loss">Start Today</button>
+                </div>
+            </div>
+            <div class="program-hero-card">
+                <img src="images/30.webp" alt="No Equipment">
+                <div class="program-hero-overlay">
+                    <h3>No Equipment</h3>
+                    <button class="btn-hero" data-program="no-equipment">Start Today</button>
+                </div>
+            </div>
+            <div class="program-hero-card">
+                <img src="images/23.jpeg" alt="Strength Training">
+                <div class="program-hero-overlay">
+                    <h3>Strength Training</h3>
+                    <button class="btn-hero" data-program="strength">Start Today</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beginner Friendly Section -->
+    <section class="program-detail" id="beginner">
+        <h2>Beginner Friendly</h2>
+        <p class="program-description">Looking to get started on your fitness journey? Try one of these beginner-friendly programs! These have shorter time commitments or have low-impact alternatives.</p>
+        <button class="btn-people-tried">1938+ People Tried</button>
+        
+        <div class="program-carousel-container" >
+            <button class="carousel-btn prev" data-carousel="beginner">‹</button>
+            <div class="program-carousel" id="beginner-carousel">
+                <div class="program-workout-card">
+                    <img src="images/full body.jpg" alt="Workout" onclick="window.location.href='program-detail.html'">
+                    <div class="workout-tags">
+                        <span class="tag-duration">15 Min</span>
+                        <span class="tag-difficulty">20 workouts</span>
+                    </div>
+                    <p class="workout-title">Full Body Starter</p>
+                </div>
+                <div class="program-workout-card">
+                    <img src="images/fat burn.jpg" alt="Workout" onclick="window.location.href='program-detail.html'">
+                    <div class="workout-tags">
+                        <span class="tag-duration">20 Min</span>
+                        <span class="tag-difficulty">25 workouts</span>
+                    </div>
+                    <p class="workout-title">Fat Burn Basics</p>
+                </div>
+
+
+                <div class="program-workout-card">
+    <img src="images/flexibility.jpg" alt="Workout" onclick="window.location.href='program-detail.html'">
+    <div class="workout-tags">
+        <span class="tag-duration">18 Min</span>
+        <span class="tag-difficulty">22 workouts</span>
+    </div>
+    <p class="workout-title">Flexibility Flow</p>
+</div>
+<div class="program-workout-card">
+    <img src="images/balance.jpg" alt="Workout" onclick="window.location.href='program-detail.html'">
+    <div class="workout-tags">
+        <span class="tag-duration">15 Min</span>
+        <span class="tag-difficulty">18 workouts</span>
+    </div>
+    <p class="workout-title">Balance Builder</p>
+</div>
+                <div class="program-workout-card">
+                    <img src="images/core.jpg" alt="Workout" onclick="window.location.href='program-detail.html'">
+                    <div class="workout-tags">
+                        <span class="tag-duration">15 Min</span>
+                        <span class="tag-difficulty">20 workouts</span>
+                    </div>
+                    <p class="workout-title">Core Strength 101</p>
+                </div>
+            </div>
+            <button class="carousel-btn next" data-carousel="beginner">›</button>
+        </div>
+
+       
+
+    </section>
+
+    <!-- Moderate to Advanced Section -->
+    <section class="program-detail" id="moderate">
+        <h2>Moderate to Advanced</h2>
+        <p class="program-description">If you're looking for something that pushes you a little harder, try any of these moderate to advanced challenges to help you progress further.</p>
+        <button class="btn-people-tried">1938+ People Tried</button>
+        
+        <div class="program-carousel-container" >
+            <button class="carousel-btn prev" data-carousel="moderate">‹</button>
+            <div class="program-carousel" id="moderate-carousel">
+                <div class="program-workout-card">
+                    <img src="images/hiit.jpg" alt="Workout" onclick="window.location.href='program-detail.html'">
+                    <div class="workout-tags">
+                        <span class="tag-duration">25 Min</span>
+                        <span class="tag-difficulty">30 workouts</span>
+                    </div>
+                    <p class="workout-title">HIIT Burn Pro</p>
+                </div>
+                <div class="program-workout-card">
+                    <img src="images/core crusher.jpg" alt="Workout">
+                    <div class="workout-tags">
+                        <span class="tag-duration">30 Min</span>
+                        <span class="tag-difficulty">28 workouts</span>
+                    </div>
+                    <p class="workout-title">Advanced Core Crusher</p>
+                </div>
+
+                <div class="program-workout-card">
+                    <img src="images/upper body.jpg" alt="Workout">
+                    <div class="workout-tags">
+                        <span class="tag-duration">30 Min</span>
+                        <span class="tag-difficulty">28 workouts</span>
+                    </div>
+                    <p class="workout-title">Upper Body Power</p>
+                </div>
+
+                <div class="program-workout-card">
+                    <img src="images/lower body.jpg" alt="Workout">
+                    <div class="workout-tags">
+                        <span class="tag-duration">30 Min</span>
+                        <span class="tag-difficulty">28 workouts</span>
+                    </div>
+                    <p class="workout-title">Lower Body Blast</p>
+                </div>
+                <div class="program-workout-card">
+                    <img src="images/ath.jpg" alt="Workout">
+                    <div class="workout-tags">
+                        <span class="tag-duration">25 Min</span>
+                        <span class="tag-difficulty">30 workouts</span>
+                    </div>
+                    <p class="workout-title">Athletic Conditioning</p>
+                </div>
+            </div>
+            <button class="carousel-btn next" data-carousel="moderate">›</button>
+        </div>
+    </section>
+
+    <!-- Weight Loss Section -->
+    <section class="program-detail" id="weight-loss">
+        <h2>Weight Loss</h2>
+        <p class="program-description">If you're looking for something that pushes you a little harder, try any of these moderate to advanced challenges to help you progress further.</p>
+        <button class="btn-people-tried">1938+ People Tried</button>
+        
+        <div class="program-carousel-container"  >
+            <button class="carousel-btn prev" data-carousel="weight-loss">‹</button>
+            <div class="program-carousel" id="weight-loss-carousel">
+                <div class="program-workout-card">
+                    <img src="images/3oday.jpg" alt="Workout" onclick="window.location.href='program-detail.html'">
+                    <div class="workout-tags">
+                        <span class="tag-duration">20 Min</span>
+                        <span class="tag-difficulty">25 workouts</span>
+                    </div>
+                    <p class="workout-title">30-Day Weight Loss Challenge</p>
+                </div>
+                <div class="program-workout-card">
+                    <img src="images/car.jpg" alt="Workout">
+                    <div class="workout-tags">
+                        <span class="tag-duration">30 Min</span>
+                        <span class="tag-difficulty">30 workouts</span>
+                    </div>
+                    <p class="workout-title">Cardio & Core Burn</p>
+                </div>
+
+                <div class="program-workout-card">
+                    <img src="images/full body fat.jpg" alt="Workout">
+                    <div class="workout-tags">
+                        <span class="tag-duration">30 Min</span>
+                        <span class="tag-difficulty">30 workouts</span>
+                    </div>
+                    <p class="workout-title">Full Body Fat Loss</p>
+                </div>
+
+                <div class="program-workout-card">
+                    <img src="images/sweat.jpg" alt="Workout">
+                    <div class="workout-tags">
+                        <span class="tag-duration">30 Min</span>
+                        <span class="tag-difficulty">30 workouts</span>
+                    </div>
+                    <p class="workout-title">Sweat & Shred</p>
+                </div>
+                <div class="program-workout-card">
+                    <img src="images/home.jpg" alt="Workout">
+                    <div class="workout-tags">
+                        <span class="tag-duration">25 Min</span>
+                        <span class="tag-difficulty">28 workouts</span>
+                    </div>
+                    <p class="workout-title">Home Weight Loss</p>
+                </div>
+            </div>
+            <button class="carousel-btn next" data-carousel="weight-loss">›</button>
+        </div>
+    </section>
+
+    <!-- Strength Training Section -->
+    <section class="program-detail" id="strength">
+        <h2>Strength Training</h2>
+        <p class="program-description">Looking to get started on your fitness journey? Try one of these beginner-friendly programs! These have shorter time commitments or have low-impact alternatives.</p>
+        <button class="btn-people-tried">1938+ People Tried</button>
+        
+        <div class="program-carousel-container"  >
+            <button class="carousel-btn prev" data-carousel="strength">‹</button>
+            <div class="program-carousel" id="strength-carousel">
+                <div class="program-workout-card">
+                    <img src="images/dum.jpg" alt="Workout" onclick="window.location.href='program-detail.html'">
+                    <div class="workout-tags">
+                        <span class="tag-duration">30 Min</span>
+                        <span class="tag-difficulty">35 workouts</span>
+                    </div>
+                    <p class="workout-title">Dumbbell Strength</p>
+                </div>
+                <div class="program-workout-card">
+                    <img src="images/bodyweight.jpg" alt="Workout">
+                    <div class="workout-tags">
+                        <span class="tag-duration">25 Min</span>
+                        <span class="tag-difficulty">30 workouts</span>
+                    </div>
+                    <p class="workout-title">Bodyweight Strength</p>
+                </div>
+                <div class="program-workout-card">
+                    <img src="images/45day.jpg" alt="Workout">
+                    <div class="workout-tags">
+                        <span class="tag-duration">25 Min</span>
+                        <span class="tag-difficulty">30 workouts</span>
+                    </div>
+                    <p class="workout-title">45-Day Strength Challenge</p>
+                </div>
+                <div class="program-workout-card">
+                    <img src="images/strength and core.jpg" alt="Workout">
+                    <div class="workout-tags">
+                        <span class="tag-duration">25 Min</span>
+                        <span class="tag-difficulty">30 workouts</span>
+                    </div>
+                    <p class="workout-title">Strength & Core</p>
+                </div>
+                <div class="program-workout-card">
+                    <img src="images/fullbody strength.jpg" alt="Workout">
+                    <div class="workout-tags">
+                        <span class="tag-duration">30 Min</span>
+                        <span class="tag-difficulty">32 workouts</span>
+                    </div>
+                    <p class="workout-title">Full Body Strength</p>
+                </div>
+            </div>
+            <button class="carousel-btn next" data-carousel="strength">›</button>
+        </div>
+    </section>
+
+    <!-- No Equipment Section -->
+    <section class="program-detail" id="no-equipment">
+        <h2>No Equipment</h2>
+        <p class="program-description">Looking to get started on your fitness journey? Try one of these beginner-friendly programs! These have shorter time commitments or have low-impact alternatives.</p>
+        <button class="btn-people-tried">1938+ People Tried</button>
+        
+        <div class="program-carousel-container"  >
+            <button class="carousel-btn prev" data-carousel="no-equipment">‹</button>
+            <div class="program-carousel" id="no-equipment-carousel">
+                <div class="program-workout-card">
+                    <img src="images/quick.jpg" alt="Workout" onclick="window.location.href='program-detail.html'">
+                    <div class="workout-tags">
+                        <span class="tag-duration">20 Min</span>
+                        <span class="tag-difficulty">22 workouts</span>
+                    </div>
+                    <p class="workout-title">Quick Home Burn</p>
+                </div>
+                <div class="program-workout-card">
+                    <img src="images/no gear.jpg" alt="Workout">
+                    <div class="workout-tags">
+                        <span class="tag-duration">15 Min</span>
+                        <span class="tag-difficulty">20 workouts</span>
+                    </div>
+                    <p class="workout-title">Full Body No Gear</p>
+                </div>
+
+                <div class="program-workout-card">
+                    <img src="images/mobility.jpg" alt="Workout">
+                    <div class="workout-tags">
+                        <span class="tag-duration">15 Min</span>
+                        <span class="tag-difficulty">20 workouts</span>
+                    </div>
+                    <p class="workout-title">Mobility & Strength</p>
+                </div>
+
+                <div class="program-workout-card">
+                    <img src="images/home cat.jpg" alt="Workout">
+                    <div class="workout-tags">
+                        <span class="tag-duration">15 Min</span>
+                        <span class="tag-difficulty">20 workouts</span>
+                    </div>
+                    <p class="workout-title">Cardio At Home</p>
+                </div>
+                <div class="program-workout-card">
+                    <img src="images/abs.jpg" alt="Workout">
+                    <div class="workout-tags">
+                        <span class="tag-duration">20 Min</span>
+                        <span class="tag-difficulty">25 workouts</span>
+                    </div>
+                    <p class="workout-title">Core & Abs Only</p>
+                </div>
+            </div>
+            <button class="carousel-btn next" data-carousel="no-equipment">›</button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <h2>Follow a meal plan now!!!</h2>
+        <p class="contact-text">Following a proper meal plan helps fuel your workouts, support recovery, and keep your body energized throughout the day. Stay consistent, eat smart, and see better results faster.</p>
+       <button class="btn-create-account" onclick="window.location.href='Recipes.html'">Try Now</button>
+      
+        <div class="contact-images">
+            <img src="images/r1.jpg" alt="Workout 1">
+            <img src="images/r3.jpg" alt="Workout 2">
+            <img src="images/r4.jpg" alt="Workout 3">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="images/gym.png" alt="Kettlebell Zone Logo">
+                <p>Kettlebell Zone is dedicated to helping you build strength, confidence, and a healthier lifestyle. From expert workout programs to nutrition guidance and premium fitness merch, we support you at every step of your fitness journey.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQs</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#facebook">Facebook</a></li>
+                        <li><a href="#instagram">Instagram</a></li>
+                        <li><a href="#twitter">Twitter</a></li>
+                        <li><a href="#youtube">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Kettlebell Zone. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/programs.js"></script>
+</body>
+</html>

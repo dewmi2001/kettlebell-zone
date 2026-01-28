@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Kettlebell Zone</title>
+    <link rel="stylesheet" href="css/signup.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Left Section -->
+        <div class="left-section">
+            <!-- Header with Logo and Navigation -->
+            <header class="header">
+                <div class="logo">
+                    <img src="images/gym.png" alt="Kettlebell Zone Logo">
+                </div>
+                <nav class="nav">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="programs.html">Workout Programs</a>
+                    <a href="recipes.html">Recipes</a>
+                    <a href="store.html">Store</a>
+                    <a href="login.html">Login</a>
+                    <a href="signup.html" class="active">Sign up</a>
+                </nav>
+            </header>
+
+            <!-- Main Content -->
+            <div class="content">
+                <h1>Track Your Progress & More!</h1>
+                <p class="subtitle">Start your fitness journey today</p>
+                
+
+                <!-- Signup Form -->
+                <form id="signup-form" action="process_signup.php" method="POST">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Enter your name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="xyz@gmail.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="tel" name="mobile" placeholder="Mobile number" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="password" name="password" placeholder="Password" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="password" name="confirm_password" placeholder="Re-enter password" required>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="notifications" name="notifications">
+                        <label for="notifications">Send me email notifications for new program launches, website or store updates (optional)</label>
+                    </div>
+
+                    <button type="submit" class="btn-create">Create Account</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Right Section with Image -->
+        <div class="right-section">
+            <div class="image-container">
+                <img src="images/2.webp" alt="Fitness Training">
+            </div>
+        </div>
+    </div>
+
+    <script src="js/signup.js"></script>
+</body>
+</html>

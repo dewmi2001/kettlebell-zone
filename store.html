@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store - Kettlebell Zone</title>
+    <link rel="stylesheet" href="css/store.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <div class="logo">
+            <img src="images/gym.png" alt="Kettlebell Zone Logo">
+        </div>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="programs.html">Workout Programs</a>
+            <a href="recipes.html">Recipes</a>
+            <a href="store.html" class="active">Store</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Signup</a>
+        </nav>
+        <div class="cart-icon" onclick="toggleCart()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span class="cart-count" id="cartCount">0</span>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="shop-hero" >
+        <div class="hero-content">
+            <h1>inspiring you for<br><span class="highlight">NEW LOOK</span><br>everyday</h1>
+            <p>Being physically active can improve your brain health, help manage weight, reduce the risk of disease, strengthen bones and muscles, and improve your ability to do everyday activities.</p>
+        </div>
+        <div class="hero-images-grid">
+            <div class="grid-item tall">
+                <img src="images/clo1.jpg" alt="Fitness Training">
+            </div>
+            <div class="grid-item">
+                <img src="images/clo12.jpg" alt="Workout Session">
+            </div>
+            <div class="grid-item">
+                <img src="images/clo13.jpg" alt="Gym Exercise">
+            </div>
+            <div class="grid-item tall">
+                <img src="images/clo7.jpg" alt="Strength Training">
+            </div>
+            <div class="grid-item">
+                <img src="images/clo5.jpg" alt="Fitness Model">
+            </div>
+            <div class="grid-item">
+                <img src="images/clo6.jpg" alt="Active Lifestyle">
+            </div>
+
+             <div class="grid-item">
+                <img src="images/clo9.jpg" alt="Active Lifestyle">
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter and Search Section -->
+    <section class="filter-section">
+        <div class="filter-container">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search products...">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.35-4.35"></path>
+                </svg>
+            </div>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">All Products</button>
+                <button class="filter-btn" data-category="bags">Bags</button>
+                <button class="filter-btn" data-category="tshirts">T-Shirts</button>
+                <button class="filter-btn" data-category="hoodies">Hoodies</button>
+                <button class="filter-btn" data-category="bottles">Bottles</button>
+                <button class="filter-btn" data-category="shoes">Shoes</button>
+               
+            </div>
+
+            <div class="sort-dropdown">
+                <select id="sortSelect">
+                    <option value="featured">Featured</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="newest">Newest First</option>
+                    <option value="rating">Highest Rated</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+        <div class="products-grid" id="productsGrid">
+            <!-- Product Card 1 -->
+            <div class="product-card" data-category="bags" data-price="75" data-rating="4.5">
+                <div class="product-image">
+                    <img src="images/tot1.jpg" alt="Tote Bag">
+                    <div class="product-badge">New</div>
+                    <div class="product-overlay">
+                        <button class="quick-view-btn" onclick="quickView(1)">Quick View</button>
+                    </div>
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <div class="product-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">(4.5)</span>
+                    </div>
+                    <h3>TOTE BAG</h3>
+                    <p class="product-description">A stylish and durable tote bag perfect for carrying gym essentials or daily items with ease and comfort.</p>
+                    <div class="product-footer">
+                        <span class="price">Rs.7500</span>
+                        <button class="add-to-cart-btn" onclick="addToCart(1, 'TOTE BAG', 75, 'images/bags2.webp')">
+                            ADD TO CART
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="product-card" data-category="tshirts" data-price="45" data-rating="4.8">
+                <div class="product-image">
+                    <img src="images/neck.jpg" alt="Peach Crew Neck">
+                    <div class="product-badge hot">Hot</div>
+                    <div class="product-overlay">
+                        <button class="quick-view-btn" onclick="quickView(2)">Quick View</button>
+                    </div>
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <div class="product-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">(4.8)</span>
+                    </div>
+                    <h3>PEACH CREW NECK</h3>
+                    <p class="product-description">Soft, breathable crew neck designed for both workouts and casual wear, offering all-day comfort and style.</p>
+                    <div class="product-footer">
+                        <span class="price">Rs.4500</span>
+                        <button class="add-to-cart-btn" onclick="addToCart(2, 'PEACH CREW NECK', 45, 'images/tshirt.webp')">
+                            ADD TO CART
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="product-card" data-category="bags" data-price="75" data-rating="4.3">
+                <div class="product-image">
+                    <img src="images/tot2.jpg" alt="Tote Bag">
+                    <div class="product-overlay">
+                        <button class="quick-view-btn" onclick="quickView(3)">Quick View</button>
+                    </div>
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <div class="product-rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-count">(4.3)</span>
+                    </div>
+                    <h3>TOTE BAG</h3>
+                    <p class="product-description">A stylish and durable tote bag perfect for carrying gym essentials or daily items with ease and comfort.</p>
+                    <div class="product-footer">
+                        <span class="price">Rs.7500</span>
+                        <button class="add-to-cart-btn" onclick="addToCart(3, 'TOTE BAG', 75, 'images/bags2.webp')">
+                            ADD TO CART
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="product-card" data-category="tshirts" data-price="45" data-rating="4.7">
+                <div class="product-image">
+                    <img src="images/band1.jpg" alt="band">
+                    <div class="product-badge">Sale</div>
+                    <div class="product-overlay">
+                        <button class="quick-view-btn" onclick="quickView(4)">Quick View</button>
+                    </div>
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <div class="product-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">(4.7)</span>
+                    </div>
+                    <h3>RESISTANCE BANDS SET</h3>
+                    <p class="product-description">High-quality resistance bands ideal for strength training, stretching, and home workouts. Suitable for beginners and advanced users.</p>
+                    <div class="product-footer">
+                        <span class="price">Rs.4500</span>
+                        <button class="add-to-cart-btn" onclick="addToCart(4, 'PEACH CREW NECK', 45, 'images/tshirt.webp')">
+                            ADD TO CART
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Product Card 4 -->
+            <div class="product-card" data-category="tshirts" data-price="45" data-rating="4.7">
+                <div class="product-image">
+                    <img src="images/duff.jpg" alt="GYM DUFFEL BAG">
+                    <div class="product-badge">Sale</div>
+                    <div class="product-overlay">
+                        <button class="quick-view-btn" onclick="quickView(4)">Quick View</button>
+                    </div>
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <div class="product-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">(4.7)</span>
+                    </div>
+                    <h3>GYM DUFFEL BAG</h3>
+                    <p class="product-description">Spacious and durable gym bag with multiple compartments to store your workout essentials with ease.</p>
+                    <div class="product-footer">
+                        <span class="price">Rs.4500</span>
+                        <button class="add-to-cart-btn" onclick="addToCart(4, 'PEACH CREW NECK', 45, 'images/tshirt.webp')">
+                            ADD TO CART
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Product Card 5 - Hoodie -->
+            <div class="product-card" data-category="hoodies" data-price="85" data-rating="4.9">
+                <div class="product-image">
+                    <img src="images/hoo.jpg" alt="Premium Hoodie">
+                    <div class="product-badge hot">Hot</div>
+                    <div class="product-overlay">
+                        <button class="quick-view-btn" onclick="quickView(5)">Quick View</button>
+                    </div>
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <div class="product-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">(4.9)</span>
+                    </div>
+                    <h3>PREMIUM HOODIE</h3>
+                    <p class="product-description">Comfortable and stylish hoodie made from premium fabric, ideal for workouts, warm-ups, and everyday wear.</p>
+                    <div class="product-footer">
+                        <span class="price">Rs.8500</span>
+                        <button class="add-to-cart-btn" onclick="addToCart(5, 'PREMIUM HOODIE', 85, 'images/hoodies.webp')">
+                            ADD TO CART
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 6 - Water Bottle -->
+            <div class="product-card" data-category="bottles" data-price="25" data-rating="4.6">
+                <div class="product-image">
+                    <img src="images/wat.jpg" alt="Water Bottle">
+                    <div class="product-badge">New</div>
+                    <div class="product-overlay">
+                        <button class="quick-view-btn" onclick="quickView(6)">Quick View</button>
+                    </div>
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <div class="product-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">(4.6)</span>
+                    </div>
+                    <h3>STEEL WATER BOTTLE</h3>
+                    <p class="product-description">Premium stainless steel water bottle that keeps drinks cold or hot for hours, perfect for gym and outdoor use.</p>
+                    <div class="product-footer">
+                        <span class="price">Rs.2500</span>
+                        <button class="add-to-cart-btn" onclick="addToCart(6, 'STEEL WATER BOTTLE', 25, 'images/32.jpg')">
+                            ADD TO CART
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 7 - Shoes -->
+            <div class="product-card" data-category="shoes" data-price="120" data-rating="4.8">
+                <div class="product-image">
+                    <img src="images/sh1.jpg" alt="Training Shoes">
+                    <div class="product-badge">Sale</div>
+                    <div class="product-overlay">
+                        <button class="quick-view-btn" onclick="quickView(7)">Quick View</button>
+                    </div>
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <div class="product-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">(4.8)</span>
+                    </div>
+                    <h3>TRAINING SHOES</h3>
+                    <p class="product-description">High-performance training shoes designed with superior grip, flexibility, and comfort for intense workouts.</p>
+                    <div class="product-footer">
+                        <span class="price">Rs.12000</span>
+                        <button class="add-to-cart-btn" onclick="addToCart(7, 'TRAINING SHOES', 120, 'images/shoess.jpg')">
+                            ADD TO CART
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 8 - Accessories -->
+            <div class="product-card" data-category="accessories" data-price="35" data-rating="4.4">
+                <div class="product-image">
+                    <img src="images/glo.jpg" alt="Gym Gloves">
+                    <div class="product-overlay">
+                        <button class="quick-view-btn" onclick="quickView(8)">Quick View</button>
+                    </div>
+                    <button class="wishlist-btn" onclick="toggleWishlist(this)">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="product-info">
+                    <div class="product-rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="rating-count">(4.4)</span>
+                    </div>
+                    <h3>TRAINING GLOVES</h3>
+                    <p class="product-description">Professional gym gloves with enhanced grip and wrist support to protect your hands during heavy lifting.</p>
+                    <div class="product-footer">
+                        <span class="price">Rs.3500</span>
+                        <button class="add-to-cart-btn" onclick="addToCart(8, 'TRAINING GLOVES', 35, 'images/g9.webp')">
+                            ADD TO CART
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Load More Button -->
+        <div class="load-more-container">
+            <button class="btn-load-more" id="loadMoreBtn">Load More Products</button>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Shopping Cart</h2>
+            <button class="close-cart" onclick="toggleCart()">×</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Subtotal:</span>
+                <span id="cartTotal">Rs.0</span>
+            </div>
+            <button class="btn-checkout" onclick="window.location.href='checkout.html'">Proceed to Checkout</button>
+            <button class="btn-continue" onclick="toggleCart()">Continue Shopping</button>
+        </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div class="modal" id="quickViewModal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeQuickView()">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalProductImage" src="" alt="Product">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalProductName"></h2>
+                    <div class="modal-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">(4.5)</span>
+                    </div>
+                    <p class="modal-price" id="modalProductPrice"></p>
+                    <p class="modal-description" id="modalProductDescription"></p>
+                    
+                    <div class="size-selector">
+                        <h4>Select Size:</h4>
+                        <div class="size-options">
+                            <button class="size-btn">XS</button>
+                            <button class="size-btn">S</button>
+                            <button class="size-btn active">M</button>
+                            <button class="size-btn">L</button>
+                            <button class="size-btn">XL</button>
+                        </div>
+                    </div>
+
+                    <div class="quantity-selector">
+                        <h4>Quantity:</h4>
+                        <div class="quantity-controls">
+                            <button onclick="decreaseQuantity()">-</button>
+                            <input type="number" id="quantityInput" value="1" min="1">
+                            <button onclick="increaseQuantity()">+</button>
+                        </div>
+                    </div>
+
+                    <button class="btn-add-modal" id="addToCartModalBtn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="images/gym.png" alt="Kettlebell Zone Logo">
+                <p>Kettlebell Zone is dedicated to helping you build strength, confidence, and a healthier lifestyle. From expert workout programs to nutrition guidance and premium fitness merch, we support you at every step of your fitness journey.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQs</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#facebook">Facebook</a></li>
+                        <li><a href="#instagram">Instagram</a></li>
+                        <li><a href="#twitter">Twitter</a></li>
+                        <li><a href="#youtube">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Kettlebell Zone. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/store.js"></script>
+</body>
+</html>

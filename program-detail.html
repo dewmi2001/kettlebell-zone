@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2023 Get Abs Challenge - Kettlebell Zone</title>
+    <link rel="stylesheet" href="css/program-detail.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <div class="logo">
+            <img src="images/gym.png" alt="Kettlebell Zone Logo">
+        </div>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="programs.html" class="active">Workout Programs</a>
+            <a href="recipes.html">Recipes</a>
+            <a href="store.html">Store</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Signup</a>
+        </nav>
+    </header>
+
+    <!-- Program Hero Section -->
+    <section class="program-hero">
+        <div class="hero-container">
+            <!-- Motivation Card -->
+            <div class="motivation-card">
+                <div class="motivation-image">
+                    <img src="images/16.avif" alt="Fitness Motivation">
+                    <div class="badge-group">
+                        <span class="badge badge-free">FREE</span>
+                        <span class="badge badge-beginner">Beginner</span>
+                    </div>
+                </div>
+                <div class="motivation-content">
+                    <h3>Motivation</h3>
+                    <p>Kick-start your fitness journey with our Fitness Motivation Program, designed to help beginners build confidence, strength, and consistency. This free program focuses on creating healthy habits while keeping workouts enjoyable, achievable, and effective for all fitness levels.</p>
+                </div>
+            </div>
+
+            <!-- Program Details Card -->
+            <div class="program-details-card">
+                <h1>2023 Get Abs Challenge</h1>
+                
+                <!-- Day Selector -->
+                <div class="day-selector">
+                    <button class="day-btn active" data-day="1">Day1</button>
+                    <button class="day-btn" data-day="2">Day2</button>
+                    <button class="day-btn" data-day="3">Day3</button>
+                    <button class="day-btn" data-day="4">Day4</button>
+                    <button class="day-btn" data-day="5">Day5</button>
+                    <button class="day-btn" data-day="6">Day6</button>
+                    <button class="day-btn" data-day="7">Day7</button>
+                    <button class="scroll-arrow">→</button>
+                </div>
+
+                <!-- Day Content -->
+                <div class="day-content" id="dayContent">
+                    <h2>Day 1's Workout</h2>
+                    
+                    <!-- Exercise List -->
+                    <div class="exercise-list">
+                        <!-- Exercise 1 -->
+                        <div class="exercise-item">
+                            <div class="exercise-marker"></div>
+                            <div class="exercise-info">
+                                <div class="exercise-image">
+                                    <img src="images/12.avif" alt="Easy Indoor Workout">
+                                    <span class="difficulty-badge beginner">BEGINNER FRIENDLY</span>
+                                </div>
+                                <div class="exercise-details">
+                                    <h3>Easy Indoor Workout</h3>
+                                    <p class="exercise-duration">5 min warm up</p>
+                                    <p class="exercise-description">A light, beginner-friendly workout designed to warm up your body, activate muscles, and prepare you for the days ahead. Perfect for easing into the challenge.</p>
+                                </div>
+                            </div>
+                            <button class="btn-complete">Complete!</button>
+                        </div>
+
+                        <!-- Exercise 2 -->
+                        <div class="exercise-item">
+                            <div class="exercise-marker"></div>
+                            <div class="exercise-info">
+                                <div class="exercise-image">
+                                    <img src="images/23.jpeg" alt="Total Core Workout">
+                                    <span class="difficulty-badge intermediate">INTERMEDIATE</span>
+                                </div>
+                                <div class="exercise-details">
+                                    <h3>Total Core Workout</h3>
+                                    <p class="exercise-duration">15 min intense</p>
+                                    <p class="exercise-description">A focused core session targeting abs, obliques, and lower back muscles. This workout increases intensity while maintaining proper form and control.</p>
+                                </div>
+                            </div>
+                            <button class="btn-complete">Complete!</button>
+                        </div>
+
+                        <!-- Exercise 3 -->
+                        <div class="exercise-item">
+                            <div class="exercise-marker"></div>
+                            <div class="exercise-info">
+                                <div class="exercise-image">
+                                    <img src="images/4.jpg" alt="20 mins easy leg workout">
+                                    <span class="difficulty-badge easy">EASY</span>
+                                </div>
+                                <div class="exercise-details">
+                                    <h3>20 mins easy leg workout</h3>
+                                    <p class="exercise-duration">20 min cardio</p>
+                                    <p class="exercise-description">A low-impact leg workout aimed at strengthening your thighs, calves, and glutes while improving balance and endurance.</p>
+                                </div>
+                            </div>
+                            <button class="btn-complete">Complete!</button>
+                        </div>
+
+                        <!-- Exercise 4 -->
+                        <div class="exercise-item">
+                            <div class="exercise-marker"></div>
+                            <div class="exercise-info">
+                                <div class="exercise-image">
+                                    <img src="images/30.webp" alt="Cool Down Stretches">
+                                    <span class="difficulty-badge beginner">BEGINNER FRIENDLY</span>
+                                </div>
+                                <div class="exercise-details">
+                                    <h3>Cool Down Stretches</h3>
+                                    <p class="exercise-duration">5 min stretching</p>
+                                    <p class="exercise-description">Gentle stretching exercises to improve flexibility, reduce muscle soreness, and enhance recovery.</p>
+                                </div>
+                            </div>
+                            <button class="btn-complete">Complete!</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Overview Section -->
+    <section class="program-overview">
+        <div class="overview-container">
+            <h2>Program Overview</h2>
+            <div class="overview-grid">
+                <div class="overview-card">
+                    <div class="overview-icon">📅</div>
+                    <h3>Duration</h3>
+                    <p>7 Days Challenge</p>
+                </div>
+                <div class="overview-card">
+                    <div class="overview-icon">⏱️</div>
+                    <h3>Time Per Day</h3>
+                    <p>30-45 Minutes</p>
+                </div>
+                <div class="overview-card">
+                    <div class="overview-icon">🎯</div>
+                    <h3>Focus Area</h3>
+                    <p>Core & Abs</p>
+                </div>
+                <div class="overview-card">
+                    <div class="overview-icon">💪</div>
+                    <h3>Difficulty</h3>
+                    <p>Beginner Friendly</p>
+                </div>
+                <div class="overview-card">
+                    <div class="overview-icon">🏠</div>
+                    <h3>Equipment</h3>
+                    <p>No Equipment Needed</p>
+                </div>
+                <div class="overview-card">
+                    <div class="overview-icon">🔥</div>
+                    <h3>Calories Burned</h3>
+                    <p>200-300 per session</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What You'll Get Section -->
+    <section class="program-benefits">
+        <div class="benefits-container">
+            <h2>What You'll Get</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <div class="benefit-content">
+                        <h3>Structured 7-Day Plan</h3>
+                        <p>Follow our expertly designed workout schedule that progressively builds your core strength</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <div class="benefit-content">
+                        <h3>Video Demonstrations</h3>
+                        <p>High-quality video guides for every exercise with proper form instructions</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <div class="benefit-content">
+                        <h3>Progress Tracking</h3>
+                        <p>Mark exercises as complete and track your journey throughout the challenge</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <div class="benefit-content">
+                        <h3>Nutrition Guide</h3>
+                        <p>Complementary meal plans and recipes to support your abs goals</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <div class="benefit-content">
+                        <h3>Community Support</h3>
+                        <p>Join thousands of others taking the challenge and share your progress</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <div class="benefit-content">
+                        <h3>Lifetime Access</h3>
+                        <p>Complete the challenge as many times as you want, whenever you want</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="testimonials-container">
+            <h2>Success Stories</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p>"This 7-day challenge completely transformed my core! I can see visible abs for the first time in years. The workouts are challenging but doable, and I love that I don't need any equipment."</p>
+                    <div class="testimonial-author">
+                        <img src="images/g1.jpg" alt="Sarah M.">
+                        <div>
+                            <h4>Sarah M.</h4>
+                            <span>Lost 3 inches off waist</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p>"As a beginner, I was worried this would be too hard, but the program is perfectly paced. The warm-ups and cool-downs make such a difference. Highly recommend!"</p>
+                    <div class="testimonial-author">
+                        <img src="images/g2.jpg" alt="Mike R.">
+                        <div>
+                            <h4>Mike R.</h4>
+                            <span>Completed 3 rounds</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p>"I've tried so many ab workouts before, but this is the first one that actually worked! The variety keeps it interesting and my core has never been stronger."</p>
+                    <div class="testimonial-author">
+                        <img src="images/g3.jpg" alt="Jessica L.">
+                        <div>
+                            <h4>Jessica L.</h4>
+                            <span>Visible results in 7 days</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="faq-container">
+            <h2>FAQ</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What is the goal of this program ?</span>
+                        <button class="faq-toggle">+</button>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The primary goal of this 7-day challenge is to strengthen your core muscles, improve your posture, and help you develop visible abdominal definition. This program combines targeted ab exercises with full-body movements to maximize fat burning while building muscle. Whether you're a complete beginner or looking to refresh your fitness routine, this challenge will help you build a solid foundation of core strength that supports all your daily activities and other workouts.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How much weight will I lose on this program</span>
+                        <button class="faq-toggle">+</button>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Weight loss varies from person to person depending on factors like starting weight, diet, metabolism, and consistency. On average, participants lose 2-5 pounds during the 7-day challenge when combined with a healthy diet. However, the focus of this program is building core strength and muscle definition rather than just weight loss. You may notice inches lost around your waist even if the scale doesn't move dramatically, as you're building lean muscle mass.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What if I find the exercise too easy or too hard ?</span>
+                        <button class="faq-toggle">+</button>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Each exercise comes with modification options! If an exercise is too difficult, we provide easier alternatives that work the same muscle groups. If you find something too easy, we also include advanced variations to increase the challenge. Listen to your body - it's better to do a modified version with proper form than to struggle through an exercise incorrectly. You can also adjust the number of repetitions or add resistance to make exercises more challenging.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What should I eat during this program?</span>
+                        <button class="faq-toggle">+</button>
+                    </div>
+                    <div class="faq-answer">
+                        <p>For best results, focus on a balanced diet rich in lean proteins, whole grains, fruits, vegetables, and healthy fats. Aim for a slight caloric deficit if weight loss is your goal (about 300-500 calories below maintenance). Stay hydrated by drinking at least 8 glasses of water daily. We recommend high-protein meals to support muscle recovery, complex carbs for energy, and plenty of fiber-rich foods. Check out our nutrition guide and recipe section for meal ideas specifically designed to complement this program.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>It's too hard! Can I split the workout up or skip some videos ?</span>
+                        <button class="faq-toggle">+</button>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! While we recommend completing all exercises in order for maximum benefit, you can split the workout into two sessions - one in the morning and one in the evening. If you need to skip a video due to time constraints or physical limitations, focus on completing at least the warm-up and one main exercise. However, try not to skip the cool-down as it's essential for recovery and preventing injury. Remember, doing something is always better than doing nothing. As you get stronger, you'll find it easier to complete the full sessions.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Do I need any equipment for this challenge?</span>
+                        <button class="faq-toggle">+</button>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No equipment is required! All exercises use your body weight, making this program perfect for home workouts. However, you may want to have a yoga mat or towel for comfort during floor exercises. Optional equipment that can enhance your experience includes: resistance bands for added challenge, a water bottle to stay hydrated, and comfortable workout clothes that allow freedom of movement.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can I do this program if I have back problems?</span>
+                        <button class="faq-toggle">+</button>
+                    </div>
+                    <div class="faq-answer">
+                        <p>If you have any existing back issues, we recommend consulting with your doctor or physical therapist before starting this program. Many of our participants with minor back discomfort actually find that strengthening their core helps alleviate pain. We provide modifications for exercises that put stress on the lower back. Always listen to your body and stop if you feel sharp pain. Proper form is crucial - focus on engaging your core rather than straining your back.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How soon will I see results?</span>
+                        <button class="faq-toggle">+</button>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Many participants report feeling stronger and noticing improved posture within the first 3-4 days. Visible changes in muscle definition typically appear within 2-3 weeks of consistent practice, especially when combined with proper nutrition. Remember that "abs are made in the kitchen" - your results will be heavily influenced by your diet. For the best and longest-lasting results, consider repeating this challenge multiple times and maintaining a healthy lifestyle beyond the 7 days.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <h2>Ready to Transform Your Core?</h2>
+            <p>Join thousands of others who have completed this challenge</p>
+            <div class="cta-buttons">
+                <button class="btn-primary-cta">Start Challenge Now</button>
+                <button class="btn-secondary-cta">Download Program PDF</button>
+            </div>
+            <div class="cta-stats">
+                <div class="stat">
+                    <h3>10,000+</h3>
+                    <p>Completed Challenges</p>
+                </div>
+                <div class="stat">
+                    <h3>4.9/5</h3>
+                    <p>Average Rating</p>
+                </div>
+                <div class="stat">
+                    <h3>92%</h3>
+                    <p>Success Rate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="images/gym.png" alt="Kettlebell Zone Logo">
+                <p>Kettlebell Zone is dedicated to helping you build strength, confidence, and a healthier lifestyle. From expert workout programs to nutrition guidance and premium fitness merch, we support you at every step of your fitness journey.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQs</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#facebook">Facebook</a></li>
+                        <li><a href="#instagram">Instagram</a></li>
+                        <li><a href="#twitter">Twitter</a></li>
+                        <li><a href="#youtube">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Kettlebell Zone. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/program-detail.js"></script>
+</body>
+</html>

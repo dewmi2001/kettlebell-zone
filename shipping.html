@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipping - Kettlebell Zone</title>
+    <link rel="stylesheet" href="css/shipping.css">
+</head>
+<body>
+    <div class="checkout-container">
+        <!-- Left Side - Shipping Options -->
+        <div class="checkout-form-section">
+            <!-- Logo -->
+            <div class="checkout-logo">
+                <img src="images/gym.png" alt="Kettlebell Zone Logo">
+            </div>
+
+            <!-- Progress Steps -->
+            <div class="progress-steps">
+                <div class="step completed">
+                    <div class="step-number">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                    </div>
+                    <span>Information</span>
+                </div>
+                <div class="step-line completed"></div>
+                <div class="step active">
+                    <div class="step-number">2</div>
+                    <span>Shipping</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <span>Payment</span>
+                </div>
+            </div>
+
+            <!-- Shipping Information Display -->
+            <div class="info-card">
+                <div class="info-card-header">
+                    <div class="info-section">
+                        <h3>Contact</h3>
+                        <p id="displayEmail">sandunidewminikularathna@gmail.com</p>
+                    </div>
+                    <button class="btn-edit" onclick="window.location.href='checkout.html'">Edit</button>
+                </div>
+                <div class="info-divider"></div>
+                <div class="info-card-header">
+                    <div class="info-section">
+                        <h3>Ship to</h3>
+                        <p id="displayAddress">sanduni kularathna, 123 Main Street, New York NY 10001, United States</p>
+                    </div>
+                    <button class="btn-edit" onclick="window.location.href='checkout.html'">Edit</button>
+                </div>
+            </div>
+
+            <!-- Shipping Method Selection -->
+            <div class="form-section">
+                <div class="section-header">
+                    <h2>Shipping Method</h2>
+                    <p class="section-subtitle">Choose your preferred delivery speed</p>
+                </div>
+
+                <form id="shippingForm">
+                    <div class="shipping-methods">
+                        <!-- Standard Shipping -->
+                        <label class="shipping-method-card" data-price="500">
+                            <input type="radio" name="shippingMethod" value="standard" checked>
+                            <div class="method-check">
+                                <div class="check-circle"></div>
+                            </div>
+                            <div class="method-content">
+                                <div class="method-header">
+                                    <div class="method-icon">
+                                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                            <rect x="1" y="3" width="15" height="13"></rect>
+                                            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                                            <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                                            <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                                        </svg>
+                                    </div>
+                                    <div class="method-info">
+                                        <h3>Standard Shipping</h3>
+                                        <p class="delivery-time">5-7 Business Days</p>
+                                        <p class="delivery-date">Estimated delivery: Feb 3 - Feb 7, 2026</p>
+                                    </div>
+                                    <div class="method-price">Rs.500</div>
+                                </div>
+                                <div class="method-features">
+                                    <span class="feature-tag">✓ Free tracking</span>
+                                    <span class="feature-tag">✓ Insurance included</span>
+                                </div>
+                            </div>
+                        </label>
+
+                        <!-- Express Shipping -->
+                        <label class="shipping-method-card popular" data-price="1000">
+                            <div class="popular-badge">Most Popular</div>
+                            <input type="radio" name="shippingMethod" value="express">
+                            <div class="method-check">
+                                <div class="check-circle"></div>
+                            </div>
+                            <div class="method-content">
+                                <div class="method-header">
+                                    <div class="method-icon">
+                                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                                        </svg>
+                                    </div>
+                                    <div class="method-info">
+                                        <h3>Express Shipping</h3>
+                                        <p class="delivery-time">2-3 Business Days</p>
+                                        <p class="delivery-date">Estimated delivery: Jan 30 - Feb 1, 2026</p>
+                                    </div>
+                                    <div class="method-price">Rs.1000</div>
+                                </div>
+                                <div class="method-features">
+                                    <span class="feature-tag">✓ Priority handling</span>
+                                    <span class="feature-tag">✓ Real-time tracking</span>
+                                    <span class="feature-tag">✓ Insurance included</span>
+                                </div>
+                            </div>
+                        </label>
+
+                        <!-- Overnight Shipping -->
+                        <label class="shipping-method-card" data-price="2000">
+                            <input type="radio" name="shippingMethod" value="overnight">
+                            <div class="method-check">
+                                <div class="check-circle"></div>
+                            </div>
+                            <div class="method-content">
+                                <div class="method-header">
+                                    <div class="method-icon">
+                                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                                            <circle cx="12" cy="13" r="4"></circle>
+                                        </svg>
+                                    </div>
+                                    <div class="method-info">
+                                        <h3>Overnight Shipping</h3>
+                                        <p class="delivery-time">Next Business Day</p>
+                                        <p class="delivery-date">Estimated delivery: Jan 28, 2026</p>
+                                    </div>
+                                    <div class="method-price">Rs.2000</div>
+                                </div>
+                                <div class="method-features">
+                                    <span class="feature-tag">✓ Fastest delivery</span>
+                                    <span class="feature-tag">✓ White glove service</span>
+                                    <span class="feature-tag">✓ Premium insurance</span>
+                                </div>
+                            </div>
+                        </label>
+
+                        <!-- Free Pickup Option -->
+                        <label class="shipping-method-card pickup" data-price="0">
+                            <div class="save-badge">Save Rs.500</div>
+                            <input type="radio" name="shippingMethod" value="pickup">
+                            <div class="method-check">
+                                <div class="check-circle"></div>
+                            </div>
+                            <div class="method-content">
+                                <div class="method-header">
+                                    <div class="method-icon">
+                                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                                        </svg>
+                                    </div>
+                                    <div class="method-info">
+                                        <h3>Store Pickup</h3>
+                                        <p class="delivery-time">Ready in 2-4 Hours</p>
+                                        <p class="delivery-date">Pick up at: 456 Fitness Ave, New York, NY</p>
+                                    </div>
+                                    <div class="method-price">FREE</div>
+                                </div>
+                                <div class="method-features">
+                                    <span class="feature-tag">✓ No shipping cost</span>
+                                    <span class="feature-tag">✓ Available today</span>
+                                </div>
+                            </div>
+                        </label>
+                    </div>
+
+                    <!-- Special Instructions -->
+                    <div class="special-instructions">
+                        <label for="instructions">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                            Delivery Instructions (Optional)
+                        </label>
+                        <textarea 
+                            id="instructions" 
+                            name="instructions" 
+                            placeholder="Add any special delivery instructions, gate codes, or preferences..."
+                            rows="3"
+                        ></textarea>
+                    </div>
+
+                    <!-- Form Actions -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn-continue" onclick="window.location.href='payment.html'">
+                            Continue to Payment
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                        <button type="button" class="btn-return" onclick="window.location.href='checkout.html'">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M19 12H5M12 19l-7-7 7-7"/>
+                            </svg>
+                            Return to Information
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Right Side - Order Summary -->
+        <div class="order-summary-section">
+            <div class="order-summary-sticky">
+                <h2>Order Summary</h2>
+
+                <!-- Cart Items -->
+                <div class="cart-items">
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="images/bags2.webp" alt="Tote Bag">
+                            <span class="item-quantity">2</span>
+                        </div>
+                        <div class="item-details">
+                            <h3>TOTE BAG</h3>
+                            <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem...</p>
+                            <div class="item-options">
+                                <span>Size: Large</span>
+                                <span>Color: Black</span>
+                            </div>
+                        </div>
+                        <div class="item-price">Rs.1900</div>
+                    </div>
+
+                    <div class="cart-item">
+                        <div class="item-image">
+                            <img src="images/tshirt.webp" alt="T-Shirt">
+                            <span class="item-quantity">1</span>
+                        </div>
+                        <div class="item-details">
+                            <h3>PEACH CREW NECK</h3>
+                            <p>Premium cotton blend crew neck t-shirt...</p>
+                            <div class="item-options">
+                                <span>Size: Medium</span>
+                                <span>Color: Peach</span>
+                            </div>
+                        </div>
+                        <div class="item-price">Rs.4500</div>
+                    </div>
+                </div>
+
+                <!-- Promo Code -->
+                <div class="promo-section">
+                    <input type="text" id="promoCode" placeholder="Enter promo code" value="SAVE10">
+                    <button class="btn-apply applied">Applied ✓</button>
+                </div>
+
+                <!-- Price Breakdown -->
+                <div class="price-breakdown">
+                    <div class="price-row">
+                        <span>Subtotal</span>
+                        <span>Rs.6400</span>
+                    </div>
+                    <div class="price-row">
+                        <span>Shipping</span>
+                        <span id="shippingCost">Rs.500</span>
+                    </div>
+                    <div class="price-row discount">
+                        <span>Discount (10% OFF)</span>
+                        <span>-Rs.640</span>
+                    </div>
+                    <div class="price-row tax">
+                        <span>Tax (8%)</span>
+                        <span id="taxAmount">Rs.420</span>
+                    </div>
+                    <div class="price-divider"></div>
+                    <div class="price-row total">
+                        <span>TOTAL</span>
+                        <span id="totalPrice">Rs.6680</span>
+                    </div>
+                </div>
+
+                <!-- Trust Badges -->
+                <div class="trust-badges">
+                    <div class="trust-badge">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                        <span>Secure Checkout</span>
+                    </div>
+                    <div class="trust-badge">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>Free Returns</span>
+                    </div>
+                    <div class="trust-badge">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="1" y="4" width="22" height="16" rx="2" ry="2"/>
+                            <line x1="1" y1="10" x2="23" y2="10"/>
+                        </svg>
+                        <span>Safe Payment</span>
+                    </div>
+                </div>
+
+                <!-- Accepted Payment Methods -->
+                <div class="payment-methods">
+                    <p>We Accept</p>
+                    <div class="payment-icons">
+                        <div class="payment-icon">💳</div>
+                        <div class="payment-icon">🔐</div>
+                        <div class="payment-icon">💰</div>
+                        <div class="payment-icon">📱</div>
+                    </div>
+                </div>
+
+                <!-- Customer Support -->
+                <div class="customer-support">
+                    <p>Need help? <a href="tel:+15551234567">Call us: +1 (555) 123-4567</a></p>
+                    <p>Or <a href="mailto:support@kettlebellzone.com">Email Support</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/shipping.js"></script>
+</body>
+</html>
